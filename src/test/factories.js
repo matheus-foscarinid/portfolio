@@ -195,11 +195,17 @@ export const mockElementTop = (top) => vi.spyOn(Element.prototype, 'getBoundingC
 
 export const stubIntersectionObserver = () => {
   const reveals = [];
+  const hides = [];
   vi.stubGlobal('IntersectionObserver', function (callback) {
-    this.observe = (target) => reveals.push(() => callback([{ isIntersecting: true, target }], this));
+    this.observe = (target) => {
+      reveals.push(() => callback([{ isIntersecting: true, target }], this));
+      hides.push(() => callback([{ isIntersecting: false, target }], this));
+    };
     this.unobserve = () => { };
+    this.disconnect = () => { };
   });
-  return () => reveals.forEach((reveal) => reveal());
+  const scrollIntoView = () => reveals.forEach((reveal) => reveal());
+  return Object.assign(scrollIntoView, { away: () => hides.forEach((hide) => hide()) });
 };
 
 export const getScoreNumbers = (root) => [...root.querySelectorAll('.score .number')].map((number) => number.textContent.trim());

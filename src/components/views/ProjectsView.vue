@@ -42,6 +42,15 @@
   const { t: $t } = useI18n();
   const featuredProjects = computed(() => [
     {
+      link: 'https://last-rental.matheus-foscarinid.workers.dev',
+      name: 'Last Rental',
+      description: $t('PROJECTS.LAST_RENTAL'),
+      note: $t('PROJECTS.LAST_RENTAL_ACCESS'),
+      stack: ['Three.js', 'TypeScript', 'GLSL', 'Cloudflare Workers'],
+      video: '/images/last_rental.mp4',
+      poster: '/images/last_rental.webp',
+    },
+    {
       link: 'https://matheusdias.dev',
       repository: 'https://github.com/matheus-foscarinid/portfolio',
       name: 'This Portfolio',
@@ -62,7 +71,8 @@
       name: 'Stamped',
       description: $t('PROJECTS.STAMPED'),
       stack: ['Vue Vapor', 'TypeScript', 'Canvas'],
-      image: '/images/stamped.webp',
+      video: '/images/stamped.mp4',
+      poster: '/images/stamped.webp',
     },
     {
       link: 'https://marketplace.visualstudio.com/items?itemName=matheus-foscarinid.json-searcher',

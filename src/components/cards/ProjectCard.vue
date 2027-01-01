@@ -33,15 +33,11 @@
         </div>
       </div>
 
-      <video
+      <ProjectClip
         v-else-if="project.video"
         class="thumb"
         :src="project.video"
-        autoplay
-        loop
-        muted
-        playsinline
-        preload="metadata"
+        :aria-label="project.name"
       />
 
       <div
@@ -108,6 +104,7 @@
 
 <script setup>
   import { computed } from 'vue';
+  import ProjectClip from '@/components/cards/ProjectClip.vue';
 
   const props = defineProps(['project']);
 
