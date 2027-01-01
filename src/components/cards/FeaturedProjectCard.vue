@@ -29,15 +29,12 @@
         </ul>
       </div>
 
-      <video
+      <ProjectClip
         v-else-if="project.video"
         class="project-image"
         :src="project.video"
-        autoplay
-        loop
-        muted
-        playsinline
-        preload="metadata"
+        :poster="project.poster"
+        :aria-label="project.name"
       />
 
       <div
@@ -86,6 +83,14 @@
         </li>
       </ul>
 
+      <p
+        v-if="project.note"
+        class="note"
+      >
+        <font-awesome-icon icon="fa-solid fa-lock" aria-hidden="true" />
+        {{ project.note }}
+      </p>
+
       <div class="buttons">
         <button
           v-if="project.link"
@@ -111,6 +116,7 @@
 
 <script setup>
   import { computed } from 'vue';
+  import ProjectClip from '@/components/cards/ProjectClip.vue';
 
   const props = defineProps(['project', 'reverse']);
 
@@ -340,6 +346,19 @@
           border: 1px solid var(--default-border);
           border-radius: 0.4rem;
         }
+      }
+
+      .note {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 0.5rem;
+        max-width: 42ch;
+        font-size: 0.85rem;
+        line-height: 1.5;
+        text-align: left;
+        color: var(--secondary-text);
+
+        svg { color: var(--accent); }
       }
 
       .buttons {

@@ -106,6 +106,8 @@
     "BENCHPREP": "Learning platform for certification training, exam prep and continuing education. Through Fullstack Labs, I built features on the main product and a containerized CI pipeline for end-to-end tests.",
     "MINHA_VISITA": "Platform for managing field teams and commercial visits, with offline checklists, real-time reports and geolocation. I helped rebuild it from the ground up with Vue and NestJS.",
     "FEATURED": "Featured Project",
+    "LAST_RENTAL": "A Brazilian video rental shop from 2006 that you walk around in, in first person, right in the browser. Pick from 3,000 DVDs, open the cases, rent them from the clerk and get a receipt that says where to stream each one. You can even restock the shelves with your own Letterboxd.",
+    "LAST_RENTAL_ACCESS": "It's a private preview for now. Send me a message and I'll give you the password.",
     "STAMPED": "Stamp the countries you've visited and share your map as a single link. No account, no server, no tracking. The whole app is one ~52 KB HTML page: a single canvas map, a Vue Vapor UI and zero geo code in the browser. Plus a passport that opens like a book, 11 themes and 6 languages.",
     "THIS_SITE": "Yep, you're looking at it. This site was engineered to feel instant. A lean Vue 3 SPA bundled with Vite and Rolldown, with native animations, code-split sections, and modern media formats. Every byte was measured.",
     "GB_EMU": "A work in progress Game Boy emulator written from scratch in Go, built as a low level study of CPU and hardware emulation. It already parses the cartridge header and decodes a handful of CPU instructions."

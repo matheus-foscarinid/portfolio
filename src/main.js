@@ -11,6 +11,7 @@ import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome'
 import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons'
 import {
   faArrowUpRightFromSquare,
+  faLock,
   faArrowRight,
   faFolder,
   faEnvelope, 
@@ -29,6 +30,7 @@ library.add(
   faGithub, 
   faLinkedin, 
   faArrowUpRightFromSquare,
+  faLock,
   faArrowRight,
   faCaretDown,
   faFolder, 
